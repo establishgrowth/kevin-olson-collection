@@ -481,7 +481,7 @@ a{color:#1A1917}a:hover{color:#8E3B2A}
       <div class="mem-copy reveal">
         <p class="eyebrow gold">In memory</p>
         <p class="mem-lead serif">Kevin made art, and lived <em>surrounded by it.</em></p>
-        <p class="mem-p">His home was full of the photographs, paintings and portraits he chose, hung beside the work of his own hands. On November 22, the people who loved him gathered among that work to remember him. Each piece has since gone home with family and friends, and part of his collection now hangs in a restaurant in California, where even more people will see it.</p>
+        <p class="mem-p">From home to home, wherever he moved, Kevin brought his art with him and filled the walls: photographs, paintings and portraits he chose, hung beside the work of his own hands. On November 22, the people who loved him gathered among that work to remember him. Each piece has since gone home with family and friends, and part of his collection now hangs in a restaurant in California, where even more people will see it.</p>
         <p class="mem-p">This site keeps the whole collection together, in one place, for good.</p>
         <div class="mem-piece">
           <div>
@@ -493,6 +493,17 @@ a{color:#1A1917}a:hover{color:#8E3B2A}
         </div>
       </div>
     </div>
+      <div class="wrap">
+      <div class="mem-ca reveal">
+        <figure><img src="images/california/restaurant-wall.jpg" alt="Kevin’s framed work and collection hung on a green wall under gallery lights at the restaurant in California" loading="lazy"><figcaption>Being hung, California</figcaption></figure>
+        <div class="mem-ca-t">
+          <p class="eyebrow gold">On view</p>
+          <p class="mem-lead serif">Now hanging <em>in California.</em></p>
+          <p class="mem-p">Part of Kevin’s collection travelled west to a restaurant in California, where his Night Garden prints and the pieces he gathered now hang on its walls for guests to enjoy.</p>
+        </div>
+        <figure><img src="images/california/restaurant-booth.jpg" alt="Three of Kevin’s framed Night Garden silkscreens hung above leather booths in the restaurant" loading="lazy"><figcaption>His Night Garden, above the booths</figcaption></figure>
+      </div>
+    </div>
   </section>
 
   <!-- The evening of November 22 -->
@@ -502,10 +513,10 @@ a{color:#1A1917}a:hover{color:#8E3B2A}
       <div class="ev-copy reveal">
         <p class="ev-date">Sunday <i>·</i> November 22 <i>·</i> 2026</p>
         <h2 class="serif ev-h" id="ev-h">An evening <em>for Kevin</em></h2>
-        <p class="ev-p">Family and friends gathered in a gallery of dark walls and warm light, with Kevin’s portrait at the center of the room, his Night Garden along one wall and his collection hung all around. By the end of the night, every piece had gone home with someone who loved him.</p>
+        <p class="ev-p">Family and friends gathered in a gallery of dark walls and warm light, with Kevin’s portrait at the center of the room, his Night Garden along one wall and his collection hung all around. They traded stories, held each other and walked the room together. By the end of the night, every piece had gone home with someone who loved him.</p>
         <p class="ev-count" id="evCount"></p>
         <div class="ev-btns">
-          <button type="button" class="btn btn-paper" data-lb="0">Watch the film</button>
+          <button type="button" class="btn btn-paper" data-lb="0">Walk through the room</button>
           <a class="btn btn-light" href="#share-photos">Share your photos</a>
         </div>
       </div>
@@ -783,6 +794,15 @@ a{color:#1A1917}a:hover{color:#8E3B2A}
 /* Night Garden and the way in */
 .pr{padding:96px 0 136px;margin-top:0;border-top:1px solid rgba(194,163,107,.22)}
 .go{padding:96px 0}
+
+/* california strip */
+.mem-ca{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.9fr) minmax(0,1fr);gap:36px;align-items:center;margin-top:96px;padding-top:72px;border-top:1px solid var(--line)}
+.mem-ca figure{margin:0}
+.mem-ca img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover}
+.mem-ca figcaption{margin-top:12px;font-size:11px;letter-spacing:2.2px;text-transform:uppercase;color:var(--mute)}
+.mem-ca-t .mem-lead{margin:14px 0 18px;font-size:clamp(30px,3vw,42px)}
+.mem-ca-t .mem-p{margin:0;font-size:16.5px;line-height:1.65}
+@media(max-width:900px){.mem-ca{grid-template-columns:1fr;gap:28px;margin-top:64px;padding-top:48px}.mem-ca-t{order:-1}}
 </style>
 <script src="config.js"></script>
 <script src="data.js"></script>
@@ -846,23 +866,29 @@ a{color:#1A1917}a:hover{color:#8E3B2A}
     var p = BY[id]; return '<a class="reveal" href="piece.html?id=' + id + '"><img src="' + p.photos[0] + '" alt="' + e(p.title) + ', Night Garden silkscreen by Kevin Olson" loading="lazy"><span>' + e(p.title) + '</span></a>';
   }).join('');
 
-  /* the evening: photos and films from November 22 */
+  /* the evening: photos and videos from November 22 */
   var EV = [
-    { v: 'images/event/video1.mp4', src: 'images/event/video1.jpg', c: 'Celebrating Kevin, a film from the night' },
+    { v: 'images/event/video2.mp4', src: 'images/event/video2.jpg', c: 'A walk through the room' },
+    { src: 'images/event/sandy-abby.jpg', c: 'Sandy and Abby, in front of the Night Garden' },
+    { src: 'images/event/sandy-vanessa-sils.jpg', c: 'Together in the gallery' },
+    { src: 'images/event/friends-selfie.jpg', c: 'Friends, together for Kevin' },
+    { v: 'images/event/video1.mp4', src: 'images/event/video1.jpg', c: 'Celebrating Kevin' },
+    { v: 'images/event/video3.mp4', src: 'images/event/video3.jpg', c: 'The memorial table and the walls' },
     { src: 'images/event/memorial-table.jpg', c: 'Candles, flowers and photographs' },
     { src: 'images/event/wall-portrait.jpg', c: 'Friend of a Friend, at the heart of the room' },
     { src: 'images/event/night-garden-wall-2.jpg', c: 'The Night Garden, with Sábado at center' },
+    { src: 'images/event/family-photos.jpg', c: 'Family photographs on the table' },
     { src: 'images/event/collection-wall.jpg', c: 'Photographs from his collection' },
     { src: 'images/event/venue-wall.jpg', c: 'The gallery walls' }
   ];
   var evGrid = document.getElementById('evGrid');
   evGrid.innerHTML = EV.map(function (m, n) {
-    return '<button type="button" class="ev-item' + (m.v ? ' ev-film-tile' : '') + '" data-lb="' + n + '" aria-label="Open ' + (m.v ? 'film' : 'photo') + ': ' + e(m.c) + '">' +
+    return '<button type="button" class="ev-item' + (n === 0 ? ' ev-film-tile' : '') + '" data-lb="' + n + '" aria-label="Open ' + (m.v ? 'video' : 'photo') + ': ' + e(m.c) + '">' +
       '<img src="' + m.src + '" alt="' + e(m.c) + '" loading="lazy">' + (m.v ? '<span class="play" aria-hidden="true"></span>' : '') +
       '<span class="c">' + e(m.c) + '</span></button>';
   }).join('');
   var nPh = EV.filter(function (m) { return !m.v; }).length, nV = EV.length - nPh;
-  document.getElementById('evCount').textContent = nPh + ' photographs · ' + nV + (nV === 1 ? ' film' : ' films');
+  document.getElementById('evCount').textContent = nPh + ' photographs · ' + nV + (nV === 1 ? ' video' : ' videos');
   var lb = document.getElementById('lb'), lbM = document.getElementById('lbM'), lbC = document.getElementById('lbC'), li = 0, lastFocus;
   function lbShow(n) {
     li = (n + EV.length) % EV.length; var m = EV[li];
