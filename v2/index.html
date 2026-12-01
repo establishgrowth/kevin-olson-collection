@@ -428,118 +428,90 @@ a{color:#1A1917}a:hover{color:#8E3B2A}
       
     </div>
   </div>
-  <!-- Kevin, with Sábado -->
-  <section id="kevin" class="kv-solo">
+  <!-- From his collection: Kevin, beside a rotating showcase of the art he lived with -->
+  <section id="collection" class="sc" aria-label="From his collection">
     <div class="wrap">
-      <figure class="mem-fig reveal">
-        <div class="mem-frame"><img src="../images/event/kevin-with-sabado.jpg" alt="Kevin Olson seated on a stool in front of his screen print “Sábado,” a black tree silhouette on cream paper, against an exposed brick wall" loading="lazy"></div>
-        <figcaption>Kevin, with “Sábado” — the last of his Night Garden prints</figcaption>
-      </figure>
-    </div>
-  </section>
-
-  <!-- In memory -->
-  <section id="memory" class="mem">
-    <div class="wrap mem-in">
-      <figure class="mem-fig reveal">
-        <a class="mem-frame" href="piece.html?id=KO-C189" style="display:block"><img src="../images/event/kevin-portrait-scan.jpg" alt="A painted portrait of Kevin Olson, seated on a white stool with his eyes closed, against a pale blue ground" loading="lazy"></a>
-        <figcaption>“Friend of a Friend” — painted by Russ White for the remembrance service</figcaption>
-      </figure>
-      <div class="mem-copy reveal">
-        <p class="eyebrow gold">In memory</p>
-        <span class="rule" aria-hidden="true"></span>
-        <p class="mem-p">Kevin made art and lived surrounded by it. His home was full of the photographs, paintings and portraits he chose, hung beside the work of his own hands.</p>
-        <p class="mem-p">On November 22, the people who loved him gathered among that work to remember him. Each piece has since gone home with family and friends. This site keeps the whole collection together, in one place, for good.</p>
-        <p class="mem-p">Part of his collection now hangs in a restaurant in California, where even more people will see it.</p>
-      </div>
-    </div>
-  </section>
-
-
-
-  <!-- From his collection: rotating showcase -->
-  <section id="collection" class="sc" aria-roledescription="carousel" aria-label="From his collection">
-    <div class="wrap sc-in">
-      <div class="sc-intro reveal">
-        <p class="eyebrow">From his collection</p>
-        <h2 class="serif sc-h">A life lived<br><em>among art.</em></h2>
-        <p class="sc-p">Photographs, paintings, prints and portraits Kevin chose, bought and lived with — shown here alongside his own work.</p>
-      </div>
-      <div class="sc-stage-wrap reveal">
-        <a class="sc-stage" id="scStage" href="gallery.html" aria-label="Open piece"></a>
-        <p class="sc-hint" id="scHint" aria-hidden="true"><span>‹</span> Swipe through the art <span>›</span></p>
-      </div>
-      <div class="sc-info reveal">
-        <div class="sc-cap" aria-live="polite">
-          <p class="sc-id" id="scId"></p>
-          <p class="sc-t serif" id="scT"></p>
-          <p class="sc-a" id="scA"></p>
+      <div class="sc-head reveal">
+        <div>
+          <p class="eyebrow">From his collection</p>
+          <h2 class="serif sc-h">A life lived<br><em>among art.</em></h2>
         </div>
-        <div class="sc-ctrl">
-          <button type="button" class="sc-b" id="scPrev" aria-label="Previous piece">‹</button>
-          <div class="sc-bar"><i id="scBar"></i></div>
-          <button type="button" class="sc-b" id="scNext" aria-label="Next piece">›</button>
-        </div>
-        <div style="display:flex;flex-wrap:wrap;gap:12px;margin-top:28px">
-          <a class="btn btn-solid" id="scOpen" href="gallery.html">View this piece</a>
-          <a class="btn" href="gallery.html?show=coll">Browse his collection</a>
+        <p class="sc-p">Photographs, paintings, prints and portraits Kevin chose, bought and lived with, shown alongside his own work. Click through, or open any piece to see it up close.</p>
+      </div>
+      <div class="sc-in">
+        <figure class="sc-kevin reveal">
+          <img src="../images/event/kevin-with-sabado.jpg" alt="Kevin Olson seated on a stool in front of his screen print “Sábado,” a black tree silhouette on cream paper, against an exposed brick wall" loading="lazy">
+          <figcaption>Kevin, with his print “Sábado”</figcaption>
+        </figure>
+        <div class="sc-main reveal" aria-roledescription="carousel" aria-label="Pieces from his collection">
+          <div class="sc-stage-wrap">
+            <a class="sc-stage" id="scStage" href="gallery.html" aria-label="Open piece"></a>
+            <p class="sc-hint" id="scHint" aria-hidden="true"><span>‹</span> Swipe through the art <span>›</span></p>
+          </div>
+          <div class="sc-info">
+            <div class="sc-cap" aria-live="polite">
+              <p class="sc-id" id="scId"></p>
+              <p class="sc-t serif" id="scT"></p>
+              <p class="sc-a" id="scA"></p>
+            </div>
+            <div class="sc-side">
+              <div class="sc-ctrl">
+                <button type="button" class="sc-b" id="scPrev" aria-label="Previous piece">‹</button>
+                <div class="sc-bar"><i id="scBar"></i></div>
+                <button type="button" class="sc-b" id="scNext" aria-label="Next piece">›</button>
+              </div>
+              <div class="sc-btns">
+                <a class="btn btn-solid" id="scOpen" href="gallery.html">View this piece</a>
+                <a class="btn" href="gallery.html?show=coll">Browse his collection</a>
+              </div>
+            </div>
+          </div>
         </div>
       </div>
     </div>
     <div class="sc-strip" id="scStrip" aria-hidden="true"></div>
   </section>
 
-  <!-- Night Garden: his own work -->
-  <section id="prints" class="pr">
-    <div class="wrap pr-in">
-      <div class="pr-copy reveal">
-        <p class="eyebrow" style="color:var(--tan)">Created by Kevin</p>
-        <h2 class="serif pr-h">Night<br><em>Garden</em></h2>
-        <p class="pr-p">Kevin’s textured screen prints: bold black botanicals on warm paper, each held in his brushed white halo and named for a day of the week, Lunes through Domingo. On November 22 they hung together, side by side, one last time.</p>
-        <div style="display:flex;flex-wrap:wrap;gap:14px;margin-top:32px">
-          <a class="btn btn-paper" href="gallery.html?show=made">See Kevin’s work</a>
-          <a class="btn btn-light" href="#evening">The evening</a>
+  <!-- In memory: Friend of a Friend -->
+  <section id="memory" class="mem">
+    <div class="wrap mem-in">
+      <figure class="mem-fig reveal">
+        <a class="mem-frame" href="piece.html?id=KO-C189" aria-label="Open Friend of a Friend, by Russ White"><img src="../images/event/kevin-portrait-scan.jpg" alt="Friend of a Friend: a painted portrait of Kevin Olson, seated on a white stool with his eyes closed, against a pale blue ground" loading="lazy"></a>
+      </figure>
+      <div class="mem-copy reveal">
+        <p class="eyebrow gold">In memory</p>
+        <p class="mem-lead serif">Kevin made art, and lived <em>surrounded by it.</em></p>
+        <p class="mem-p">His home was full of the photographs, paintings and portraits he chose, hung beside the work of his own hands. On November 22, the people who loved him gathered among that work to remember him. Each piece has since gone home with family and friends, and part of his collection now hangs in a restaurant in California, where even more people will see it.</p>
+        <p class="mem-p">This site keeps the whole collection together, in one place, for good.</p>
+        <div class="mem-piece">
+          <div>
+            <p class="eyebrow">The portrait</p>
+            <p class="mem-pt serif">Friend of a <em>Friend</em></p>
+            <p class="mem-pa">Russ White · Painted for Kevin’s remembrance service</p>
+          </div>
+          <a class="btn" href="piece.html?id=KO-C189">View the piece</a>
         </div>
       </div>
-      <div class="pr-wall" id="prWall"></div>
     </div>
   </section>
 
-  <!-- The evening -->
-  <section id="evening" class="ev ev-compact" aria-labelledby="ev-h">
+  <!-- The evening of November 22 -->
+  <section id="evening" class="ev" aria-labelledby="ev-h">
     <div class="ev-glow" aria-hidden="true"></div>
-    <div class="wrap">
-      <div class="ev-top">
-        <div class="ev-copy reveal">
-          <p class="ev-date">Sunday <i>·</i> November 22 <i>·</i> 2026</p>
-          <h2 class="serif ev-h" id="ev-h">An evening<br><em>for Kevin</em></h2>
-          <p class="ev-p">Family and friends gathered in a gallery of dark walls and warm light, with Kevin’s portrait at the center of the room, his Night Garden along one wall and his collection hung all around. Candles were lit, the guest book filled, and a lifetime of photographs covered the memorial table.</p>
-          <p class="ev-p">By the end of the night, every piece had gone home with someone who loved him.</p>
-          <p class="ev-p"><a class="btn btn-light" href="gallery.html">See the collection →</a></p>
-        </div>
-        <button type="button" class="ev-hero reveal" data-lb="0" aria-label="Open photo: the memorial table">
-          <img src="../images/event/memorial-table.jpg" alt="The memorial table: red candles in silver candelabras, flowers, framed portraits and a spread of family photographs">
-          <span class="ev-cap">Candles, flowers and photographs</span>
-        </button>
-      </div>
-
-      <div class="ev-film reveal">
-        <div class="ev-film-v">
-          <video src="../images/event/video1.mp4" poster="../images/event/video1.jpg" controls playsinline preload="none" aria-label="Celebrating Kevin, a short film from the evening"></video>
-        </div>
-        <div class="ev-film-t">
-          <p class="eyebrow gold">A film from the night</p>
-          <h3 class="serif">Celebrating <em>Kevin</em></h3>
-          <p>A few moments from the evening: the room filling with the people who knew him, and his work on every wall.</p>
-        </div>
-      </div>
-
-      <div class="ev-gh reveal">
-        <p class="eyebrow gold">The evening in pictures</p>
+    <div class="wrap ev-in">
+      <div class="ev-copy reveal">
+        <p class="ev-date">Sunday <i>·</i> November 22 <i>·</i> 2026</p>
+        <h2 class="serif ev-h" id="ev-h">An evening <em>for Kevin</em></h2>
+        <p class="ev-p">Family and friends gathered in a gallery of dark walls and warm light, with Kevin’s portrait at the center of the room, his Night Garden along one wall and his collection hung all around. By the end of the night, every piece had gone home with someone who loved him.</p>
         <p class="ev-count" id="evCount"></p>
+        <div class="ev-btns">
+          <button type="button" class="btn btn-paper" data-lb="0">Watch the film</button>
+          <a class="btn btn-light" href="#share-photos">Share your photos</a>
+        </div>
       </div>
-      <div class="ev-grid" id="evGrid"></div>
-
+      <div class="ev-mosaic" id="evGrid"></div>
+    </div>
+    <div class="wrap">
       <div class="up reveal" id="share-photos">
         <div class="up-copy">
           <p class="eyebrow gold">Were you there?</p>
@@ -572,6 +544,22 @@ a{color:#1A1917}a:hover{color:#8E3B2A}
     <figure class="lb-f"><div class="lb-m" id="lbM"></div><figcaption id="lbC"></figcaption></figure>
     <button type="button" class="lb-a r" aria-label="Next">›</button>
   </div>
+
+  <!-- Night Garden: his own work -->
+  <section id="prints" class="pr">
+    <div class="wrap pr-in">
+      <div class="pr-copy reveal">
+        <p class="eyebrow" style="color:var(--tan)">Created by Kevin</p>
+        <h2 class="serif pr-h">Night<br><em>Garden</em></h2>
+        <p class="pr-p">Kevin’s textured screen prints: bold black botanicals on warm paper, each held in his brushed white halo and named for a day of the week, Lunes through Domingo. On November 22 they hung together, side by side, one last time.</p>
+        <div style="display:flex;flex-wrap:wrap;gap:14px;margin-top:32px">
+          <a class="btn btn-paper" href="gallery.html?show=made">See Kevin’s work</a>
+          <a class="btn btn-light" href="gallery.html">Enter the gallery</a>
+        </div>
+      </div>
+      <div class="pr-wall" id="prWall"></div>
+    </div>
+  </section>
 
   <!-- Into the gallery -->
   <section class="go">
@@ -647,9 +635,6 @@ a{color:#1A1917}a:hover{color:#8E3B2A}
 .rule{display:block;width:64px;height:1px;background:#C2A36B;margin:28px 0}
 .mem{padding:130px 0 120px;background:var(--paper)}
 .mem-in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:80px;align-items:center}
-.kv-solo{padding:86px 0 56px;background:var(--paper)}
-.kv-solo .wrap{display:flex;justify-content:center}
-.kv-solo .mem-fig{margin:0;max-width:420px;width:100%}
 .mem-fig{margin:0}
 .mem-frame{padding:14px;border:1px solid #C2A36B;background:#FBF8F3;box-shadow:0 30px 60px -30px rgba(11,10,9,.35)}
 .mem-frame img{display:block;width:100%;aspect-ratio:3/4;object-fit:cover;filter:saturate(.92)}
@@ -664,11 +649,6 @@ a{color:#1A1917}a:hover{color:#8E3B2A}
 .ev-crest{display:flex;align-items:center;justify-content:center;gap:22px;margin-bottom:70px}
 .ev-crest .ln{flex:0 1 220px;height:1px;background:linear-gradient(90deg,transparent,#C2A36B)}
 .ev-crest .ln:last-child{background:linear-gradient(90deg,#C2A36B,transparent)}
-.ev.ev-compact{padding:70px 0 90px}
-.ev.ev-compact .ev-h{font-size:clamp(42px,5.5vw,72px)}
-.ev.ev-compact .ev-film{margin-top:64px;padding:40px 0}
-.ev.ev-compact .ev-gh{margin-top:56px}
-.ev.ev-compact .ev-grid{columns:3 220px}
 .ev-mark{width:58px!important;height:58px!important;font-size:26px!important;color:#C2A36B;border-color:#C2A36B!important}
 .ev-top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:72px;align-items:center}
 .ev-date{margin:0;font-size:12.5px;letter-spacing:4px;text-transform:uppercase;color:#C2A36B}
@@ -742,6 +722,67 @@ a{color:#1A1917}a:hover{color:#8E3B2A}
 .lb-a{top:50%;transform:translateY(-50%)}.lb-a.l{left:14px}.lb-a.r{right:14px}
 .lb-x:hover,.lb-a:hover{background:#C2A36B;color:#080706}
 @media(max-width:640px){.lb{padding:60px 8px}.lb-a{top:auto;bottom:14px;transform:none}}
+
+/* ---------- layout v3: gallery-first, tighter rhythm ---------- */
+/* From his collection: Kevin beside the showcase */
+.sc{padding:96px 0 0}
+.sc-head{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:20px 64px;align-items:end;margin-bottom:40px}
+.sc-h{margin:14px 0 0;font-size:clamp(44px,5vw,72px);line-height:1}
+.sc-p{margin:0;max-width:460px;justify-self:end}
+.sc-in{display:grid;grid-template-columns:minmax(0,.78fr) minmax(0,1.22fr);grid-template-areas:none;column-gap:24px;align-items:stretch}
+.sc-kevin{position:relative;margin:0;min-height:480px;background:var(--ink);overflow:hidden}
+.sc-kevin img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 30%;display:block;transition:transform 1.4s cubic-bezier(.2,.7,.2,1)}
+.sc-kevin:hover img{transform:scale(1.025)}
+.sc-kevin figcaption{position:absolute;left:0;right:0;bottom:0;padding:56px 20px 18px;background:linear-gradient(transparent,rgba(11,10,9,.82));color:#EDE4D6;font-size:11px;letter-spacing:2px;text-transform:uppercase}
+.sc-main{min-width:0;display:flex;flex-direction:column}
+.sc-stage{height:min(64vh,600px);min-height:400px}
+.sc-info{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px 32px;align-items:start;padding-top:22px}
+.sc-cap{margin:0;border:0;padding:0;min-height:92px}
+.sc-t{font-size:28px}
+.sc-side{display:flex;flex-direction:column;gap:16px;min-width:300px}
+.sc-ctrl{margin:0}
+.sc-btns{display:flex;flex-wrap:wrap;gap:10px}
+.sc-btns .btn{padding:0 18px}
+.sc-strip{margin-top:56px}
+@media(max-width:860px){
+  .sc{padding-top:72px}
+  .sc-head{grid-template-columns:1fr;margin-bottom:28px}
+  .sc-p{justify-self:start}
+  .sc-in{grid-template-columns:1fr;row-gap:20px}
+  .sc-kevin{min-height:0;aspect-ratio:4/5}
+  .sc-info{grid-template-columns:1fr}
+  .sc-side{min-width:0}
+  .sc-cap{min-height:0}
+}
+/* In memory: Friend of a Friend */
+.mem{padding:96px 0}
+.mem-in{grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:72px}
+#memory .mem-frame{display:block}
+#memory .mem-frame img{aspect-ratio:auto;object-fit:contain}
+.mem-lead{margin:18px 0 26px;font-size:clamp(34px,3.6vw,50px);line-height:1.08;color:var(--ink2);max-width:560px}
+.mem-lead em{color:#8C7356}
+.mem-p{font-size:18px}
+.mem-piece{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:18px 28px;margin-top:34px;padding-top:26px;border-top:1px solid var(--line);max-width:560px}
+.mem-pt{margin:8px 0 4px;font-size:32px;line-height:1.05}
+.mem-pa{margin:0;font-size:14px;color:var(--mute)}
+@media(max-width:860px){.mem{padding:72px 0}.mem-in{grid-template-columns:1fr;gap:40px}}
+/* The evening: copy beside a photo mosaic */
+.ev{padding:96px 0}
+.ev-in{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:64px;align-items:center}
+.ev-h{margin:18px 0 22px;font-size:clamp(44px,5vw,76px);line-height:.95}
+.ev-p{font-size:17px}
+.ev-count{margin:22px 0 0}
+.ev-btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.ev-mosaic{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-auto-rows:clamp(130px,13vw,190px);gap:12px}
+.ev-mosaic .ev-item{margin:0;height:100%}
+.ev-mosaic .ev-item img{height:100%;object-fit:cover}
+.ev-mosaic .ev-film-tile{grid-column:span 2;grid-row:span 2}
+.ev-mosaic .ev-film-tile img{object-position:50% 35%}
+.ev .up{margin-top:72px;padding:44px}
+@media(max-width:900px){.ev{padding:72px 0}.ev-in{grid-template-columns:1fr;gap:40px}.ev-mosaic{grid-auto-rows:120px;gap:8px}.ev .up{margin-top:56px;padding:28px 20px}}
+/* Night Garden and the way in */
+.pr{padding:96px 0 136px;margin-top:0;border-top:1px solid rgba(194,163,107,.22)}
+.go{padding:96px 0}
 </style>
 <script src="config.js"></script>
 <script src="../data.js"></script>
@@ -808,20 +849,21 @@ a{color:#1A1917}a:hover{color:#8E3B2A}
 
   /* the evening: photos and films from November 22 */
   var EV = [
+    { v: '../images/event/video1.mp4', src: '../images/event/video1.jpg', c: 'Celebrating Kevin, a film from the night' },
     { src: '../images/event/memorial-table.jpg', c: 'Candles, flowers and photographs' },
-    { src: '../images/event/wall-portrait.jpg', c: 'Kevin’s portrait, at the heart of the room' },
+    { src: '../images/event/wall-portrait.jpg', c: 'Friend of a Friend, at the heart of the room' },
     { src: '../images/event/night-garden-wall-2.jpg', c: 'The Night Garden, with Sábado at center' },
     { src: '../images/event/collection-wall.jpg', c: 'Photographs from his collection' },
     { src: '../images/event/venue-wall.jpg', c: 'The gallery walls' }
   ];
   var evGrid = document.getElementById('evGrid');
-  evGrid.innerHTML = EV.slice(1).map(function (m, n) {
-    return '<button type="button" class="ev-item reveal" data-lb="' + (n + 1) + '" aria-label="Open ' + (m.v ? 'film' : 'photo') + ': ' + e(m.c) + '">' +
+  evGrid.innerHTML = EV.map(function (m, n) {
+    return '<button type="button" class="ev-item' + (m.v ? ' ev-film-tile' : '') + '" data-lb="' + n + '" aria-label="Open ' + (m.v ? 'film' : 'photo') + ': ' + e(m.c) + '">' +
       '<img src="' + m.src + '" alt="' + e(m.c) + '" loading="lazy">' + (m.v ? '<span class="play" aria-hidden="true"></span>' : '') +
       '<span class="c">' + e(m.c) + '</span></button>';
   }).join('');
-  var nPh = EV.filter(function (m) { return !m.v; }).length, nV = EV.length - nPh + 1;
-  document.getElementById('evCount').textContent = nPh + ' photographs · ' + nV + ' films';
+  var nPh = EV.filter(function (m) { return !m.v; }).length, nV = EV.length - nPh;
+  document.getElementById('evCount').textContent = nPh + ' photographs · ' + nV + (nV === 1 ? ' film' : ' films');
   var lb = document.getElementById('lb'), lbM = document.getElementById('lbM'), lbC = document.getElementById('lbC'), li = 0, lastFocus;
   function lbShow(n) {
     li = (n + EV.length) % EV.length; var m = EV[li];
