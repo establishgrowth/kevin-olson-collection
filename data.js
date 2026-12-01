@@ -2666,5 +2666,17 @@ window.PIECES = [
   "video": "",
   "details": "Color print, matted",
   "series": "Shannon Kennedy Portfolio"
+ },
+ {
+  "id": "KO-C189",
+  "made": false,
+  "title": "Friend of a Friend",
+  "artist": "Russ White",
+  "photos": [
+   "images/event/kevin-portrait-scan.jpg"
+  ],
+  "video": "",
+  "details": "Painting, made for Kevin's remembrance service, November 22, 2026",
+  "series": "In Remembrance"
  }
 ];
