@@ -191,12 +191,18 @@ a{color:#1A1917}a:hover{color:#8E3B2A}
     </header>
 
     <!-- Stage -->
-    <div style="position: relative; z-index: 2; flex: 1; width: 100%; max-width: 1360px; margin: 0 auto; padding: 0 40px 56px; box-sizing: border-box; display: flex; flex-wrap: wrap-reverse; align-items: flex-end; gap: 32px;">
+    <div class="hero-row" style="position: relative; z-index: 2; flex: 1; width: 100%; max-width: 1360px; margin: 0 auto; padding: 0 40px 56px; box-sizing: border-box; display: flex; flex-wrap: wrap-reverse; align-items: flex-end; gap: 32px;">
+
+      <!-- Kevin -->
+        <div class="hero-photo-col"><figure class="hero-photo ko-fade2">
+          <img src="images/event/kevin-with-sabado.jpg" alt="Kevin Olson seated on a stool in front of his screen print “Sábado,” a black tree silhouette on cream paper, against an exposed brick wall" width="1412" height="2048">
+          <figcaption>Kevin, with his print “Sábado”</figcaption>
+        </figure></div>
 
       <!-- Type -->
-      <div style="flex: 1 1 520px; min-width: 0; padding-bottom: 24px;">
+      <div class="hero-type" style="flex: 1 1 360px; min-width: 0; padding-bottom: 24px;">
         <p class="ko-fade" style="margin: 0 0 22px; font-size: 13px; letter-spacing: 4px; text-transform: uppercase; color: #C9B39A;">In loving memory</p>
-        <h1 aria-label="Kevin Olson" style="margin: 0; font-family: 'Instrument Serif', serif; font-weight: 400; font-size: clamp(72px, 11vw, 176px); line-height: 0.86; letter-spacing: -2px; color: #F3EEE6;">
+        <h1 aria-label="Kevin Olson" style="margin: 0; font-family: 'Instrument Serif', serif; font-weight: 400; font-size: clamp(56px, 6.4vw, 104px); line-height: 0.88; letter-spacing: -2px; color: #F3EEE6;">
           <span aria-hidden="true" style="display: block; overflow: hidden; padding-bottom: 6px;">
             <span class="ko-letter" style="animation-delay: 1.60s">K</span><span class="ko-letter" style="animation-delay: 1.67s">e</span><span class="ko-letter" style="animation-delay: 1.74s">v</span><span class="ko-letter" style="animation-delay: 1.81s">i</span><span class="ko-letter" style="animation-delay: 1.88s">n</span>
           </span>
@@ -213,10 +219,6 @@ a{color:#1A1917}a:hover{color:#8E3B2A}
 
       <!-- The tree, rendered from his piece -->
       <div style="flex: 1 1 420px; min-width: 0; height: min(78vh, 760px); min-height: 460px; position: relative; display: flex; align-items: flex-end; justify-content: center;">
-        <figure class="hero-photo ko-fade2">
-          <img src="images/event/kevin-with-sabado.jpg" alt="Kevin Olson seated on a stool in front of his screen print “Sábado,” a black tree silhouette on cream paper, against an exposed brick wall" width="1412" height="2048">
-          <figcaption>Kevin, with his print “Sábado”</figcaption>
-        </figure>
         <div class="hero-sil">
         <div class="ko-breathe" aria-hidden="true" style="position: absolute; left: 6%; right: 6%; top: 4%; bottom: 8%; background: #F3EEE6; border-radius: 47% 53% 41% 59% / 55% 43% 57% 45%; filter: blur(28px);"></div>
         <div class="ko-sway" role="img" aria-label="Kevin Olson's botanical silhouettes, drawing in and dissolving into one another" style="position: relative; height: 100%; aspect-ratio: 1086 / 1448;">
@@ -813,14 +815,16 @@ a{color:#1A1917}a:hover{color:#8E3B2A}
 .mem-ca a,.mem-p a{color:inherit;text-decoration:underline;text-decoration-color:#C2A36B;text-underline-offset:3px}
 
 /* layout v4: Kevin in the hero, full-width collection */
-#top .hero-photo{position:relative;z-index:2;margin:0;height:100%;aspect-ratio:1412/2048;max-width:100%;box-shadow:0 40px 80px -30px rgba(0,0,0,.8);outline:1px solid rgba(201,179,154,.35);outline-offset:10px}
-#top .hero-photo img{display:block;width:100%;height:100%;object-fit:cover}
-#top .hero-photo figcaption{position:absolute;left:0;right:0;bottom:0;padding:56px 18px 16px;background:linear-gradient(transparent,rgba(11,10,9,.85));color:#EDE4D6;font-size:11px;letter-spacing:2px;text-transform:uppercase}
-#top .hero-sil{position:absolute;z-index:1;top:0;bottom:0;left:38%;right:-14%;opacity:.5;display:flex;align-items:flex-end;justify-content:center;pointer-events:none}
-#top .hero-sil>div{position:absolute!important}
+#top .hero-sil{display:contents}
+#top .hero-photo-col{flex:0 1 330px;min-width:0;height:min(70vh,640px);min-height:420px;display:flex;align-items:flex-end}
+#top .hero-photo{position:relative;z-index:2;margin:0;height:100%;width:100%;box-shadow:0 40px 80px -30px rgba(0,0,0,.8);outline:1px solid rgba(201,179,154,.35);outline-offset:10px}
+#top .hero-photo img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 30%}
+#top .hero-photo figcaption{position:absolute;left:0;right:0;bottom:0;padding:56px 16px 14px;background:linear-gradient(transparent,rgba(11,10,9,.85));color:#EDE4D6;font-size:10.5px;letter-spacing:1.8px;text-transform:uppercase}
+#top .hero-row{gap:48px!important}
+@media(min-width:1101px){#top .hero-row{flex-wrap:nowrap!important;align-items:flex-end!important}#top .hero-type{flex:1 1 380px!important}}
+@media(max-width:1100px){#top .hero-row{flex-wrap:wrap!important;flex-direction:column;align-items:stretch!important}#top .hero-photo-col{order:1;flex:0 0 auto;height:auto;min-height:0;width:min(78vw,380px);margin:0 auto}#top .hero-photo{height:auto;aspect-ratio:1412/2048}#top .hero-type{order:2;flex:0 0 auto!important}#top .hero-row>div:last-child{order:3;height:min(54vh,420px)!important;min-height:300px!important}}
 .sc-in{grid-template-columns:minmax(0,1fr)}
 .sc-stage{height:min(72vh,680px)}
-@media(max-width:900px){#top .hero-photo{height:auto;width:min(78vw,420px)}#top .hero-sil{left:10%;right:-30%;opacity:.35}}
 .ev-mosaic .ev-item:last-child{grid-column:span 2}
 </style>
 <script src="config.js"></script>
