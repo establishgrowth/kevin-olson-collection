@@ -6,10 +6,10 @@ A private preview of the gallery for Eric and close friends.
 
 | File | What it is |
 |---|---|
-| `v2/` | The memorial edition (Nov 25): its own index, gallery and piece pages, sharing images, data.js and notes.js with the original |
-| `index.html` | Homepage: opening, "From his collection" showcase, Night Garden prints coming soon |
-| `gallery.html` | All 150 pieces together, with filters, search and the heart (select) button |
-| `piece.html` | One page per piece (`piece.html?id=KO-C007`), with photos, Inquire, Share a story |
+| `v2/` | Redirects only: old /v2/ links forward to the same page at the root |
+| `index.html` | Homepage (memorial edition): opening, his collection beside Kevin, Friend of a Friend, the evening, Night Garden |
+| `gallery.html` | Every piece together, with filters and search |
+| `piece.html` | One page per piece (`piece.html?id=KO-C007`), with photos, notes from friends, Share a memory |
 | `data.js` | The catalog: every piece, its ID, title, artist and photos (made from the master spreadsheet) |
 | `config.js` | One setting: the Google Sheet web address for form submissions |
 | `site.css`, `site.js` | Shared design, selections list and forms |
