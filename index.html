@@ -472,6 +472,20 @@ a{color:#1A1917}a:hover{color:#8E3B2A}
     <div class="sc-strip" id="scStrip" aria-hidden="true"></div>
   </section>
 
+  <!-- Now hanging at Sutro Hall -->
+  <section id="sutro" class="mem-ca-sec">
+    <div class="wrap">
+      <div class="mem-ca reveal">
+        <figure><img src="images/california/restaurant-wall.jpg" alt="Kevin’s framed work and collection hung on a green wall under gallery lights at Sutro Hall in San Francisco" loading="lazy"><figcaption>Being hung at Sutro Hall</figcaption></figure>
+        <div class="mem-ca-t">
+          <p class="eyebrow gold">On view</p>
+          <p class="mem-lead serif">Now hanging <em>at Sutro Hall.</em></p>
+          <p class="mem-p">Part of Kevin’s collection now hangs at <a href="https://sutrohall.com/about" target="_blank" rel="noopener">Sutro Hall</a> in San Francisco.</p>
+        </div>
+        <figure><img src="images/california/restaurant-booth.jpg" alt="Three of Kevin’s framed Night Garden silkscreens hung above leather booths at Sutro Hall" loading="lazy"><figcaption>His Night Garden, above the booths at Sutro Hall</figcaption></figure>
+      </div>
+  </section>
+
   <!-- In memory: Friend of a Friend -->
   <section id="memory" class="mem">
     <div class="wrap mem-in">
@@ -493,17 +507,7 @@ a{color:#1A1917}a:hover{color:#8E3B2A}
         </div>
       </div>
     </div>
-      <div class="wrap">
-      <div class="mem-ca reveal">
-        <figure><img src="images/california/restaurant-wall.jpg" alt="Kevin’s framed work and collection hung on a green wall under gallery lights at Sutro Hall in San Francisco" loading="lazy"><figcaption>Being hung at Sutro Hall</figcaption></figure>
-        <div class="mem-ca-t">
-          <p class="eyebrow gold">On view</p>
-          <p class="mem-lead serif">Now hanging <em>at Sutro Hall.</em></p>
-          <p class="mem-p">Part of Kevin’s collection travelled to <a href="https://sutrohall.com/about" target="_blank" rel="noopener">Sutro Hall</a>, a restaurant in downtown San Francisco, where his Night Garden prints and the pieces he gathered now hang on its walls for guests to enjoy.</p>
-        </div>
-        <figure><img src="images/california/restaurant-booth.jpg" alt="Three of Kevin’s framed Night Garden silkscreens hung above leather booths at Sutro Hall" loading="lazy"><figcaption>His Night Garden, above the booths at Sutro Hall</figcaption></figure>
       </div>
-    </div>
   </section>
 
   <!-- The evening of November 22 -->
@@ -796,13 +800,14 @@ a{color:#1A1917}a:hover{color:#8E3B2A}
 .go{padding:96px 0}
 
 /* california strip */
-.mem-ca{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.9fr) minmax(0,1fr);gap:36px;align-items:center;margin-top:96px;padding-top:72px;border-top:1px solid var(--line)}
+.mem-ca-sec{padding:96px 0 0}
+.mem-ca{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.9fr) minmax(0,1fr);gap:36px;align-items:center}
 .mem-ca figure{margin:0}
 .mem-ca img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover}
 .mem-ca figcaption{margin-top:12px;font-size:11px;letter-spacing:2.2px;text-transform:uppercase;color:var(--mute)}
 .mem-ca-t .mem-lead{margin:14px 0 18px;font-size:clamp(30px,3vw,42px)}
 .mem-ca-t .mem-p{margin:0;font-size:16.5px;line-height:1.65}
-@media(max-width:900px){.mem-ca{grid-template-columns:1fr;gap:28px;margin-top:64px;padding-top:48px}.mem-ca-t{order:-1}}
+@media(max-width:900px){.mem-ca-sec{padding-top:64px}.mem-ca{grid-template-columns:1fr;gap:28px}.mem-ca-t{order:-1}}
 .mem-ca a,.mem-p a{color:inherit;text-decoration:underline;text-decoration-color:#C2A36B;text-underline-offset:3px}
 </style>
 <script src="config.js"></script>
