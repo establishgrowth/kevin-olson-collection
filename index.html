@@ -528,6 +528,7 @@ a{color:#1A1917}a:hover{color:#8E3B2A}
         </div>
       </div>
       <div class="ev-mosaic" id="evGrid"></div>
+      <div class="ev-nav" aria-label="Evening photos"><button type="button" class="ev-arw" id="evPrev" aria-label="Previous photo">‹</button><span id="evPos">1 / 11</span><button type="button" class="ev-arw" id="evNext" aria-label="Next photo">›</button></div>
     </div>
     <div class="wrap">
       <div class="up reveal" id="share-photos">
@@ -840,6 +841,21 @@ a{color:#1A1917}a:hover{color:#8E3B2A}
 .mem-home figure:hover img{transform:scale(1.03)}
 .mh-cap{grid-column:1/-1;margin:6px 0 0;font-size:11px;letter-spacing:2.2px;text-transform:uppercase;color:var(--mute)}
 @media(max-width:700px){.mem-home{grid-template-columns:1fr 1fr;gap:10px;margin-top:48px}.mh-a{grid-column:1/-1}.mh-a img{aspect-ratio:4/4.4}}
+
+/* evening: swipe carousel on phones */
+.ev-nav{display:none}
+@media(max-width:900px){
+.ev-in{min-width:0}
+.ev-mosaic{display:flex!important;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px!important;margin:0 -20px;padding:0 20px 4px;scroll-padding:0 20px;scrollbar-width:none;-webkit-overflow-scrolling:touch;align-items:flex-start}
+.ev-mosaic .ev-item,.ev-mosaic .ev-item img{transform:none!important;opacity:1!important}
+.ev-mosaic::-webkit-scrollbar{display:none}
+.ev-mosaic .ev-item,.ev-mosaic .ev-film-tile,.ev-mosaic .ev-item:last-child{flex:0 0 84%;height:auto!important;scroll-snap-align:start;background:transparent;grid-column:auto;grid-row:auto}
+.ev-mosaic .ev-item img{height:auto!important;aspect-ratio:4/5;object-fit:cover}
+.ev-mosaic .ev-item .play{top:calc(50% - 22px)}
+.ev-mosaic .ev-item .c{position:static;opacity:1;transform:none;background:none;padding:14px 2px 0;font-size:10.5px;letter-spacing:1.8px;line-height:1.5;color:#A79C8E}
+.ev-nav{display:flex;align-items:center;justify-content:center;gap:22px;margin-top:8px;font-size:11px;letter-spacing:2.4px;color:#A79C8E}
+.ev-arw{width:44px;height:44px;border:1px solid rgba(201,179,154,.45);background:transparent;color:#EDE4D6;font-size:20px;line-height:1;cursor:pointer}
+}
 </style>
 <script src="config.js"></script>
 <script src="data.js"></script>
@@ -923,6 +939,13 @@ a{color:#1A1917}a:hover{color:#8E3B2A}
       '<img src="' + m.src + '" alt="' + e(m.c) + '" loading="lazy">' + (m.v ? '<span class="play" aria-hidden="true"></span>' : '') +
       '<span class="c">' + e(m.c) + '</span></button>';
   }).join('');
+  var evPos = document.getElementById('evPos');
+  function evStep() { var it = evGrid.children[0]; return it ? it.getBoundingClientRect().width + 12 : 300; }
+  function evIdx() { return Math.min(EV.length - 1, Math.round(evGrid.scrollLeft / evStep())); }
+  evGrid.addEventListener('scroll', function () { evPos.textContent = (evIdx() + 1) + ' / ' + EV.length; }, { passive: true });
+  evPos.textContent = '1 / ' + EV.length;
+  document.getElementById('evPrev').addEventListener('click', function () { evGrid.scrollBy({ left: -evStep(), behavior: 'smooth' }); });
+  document.getElementById('evNext').addEventListener('click', function () { evGrid.scrollBy({ left: evStep(), behavior: 'smooth' }); });
   var nPh = EV.filter(function (m) { return !m.v; }).length, nV = EV.length - nPh;
   document.getElementById('evCount').textContent = nPh + ' photographs · ' + nV + (nV === 1 ? ' video' : ' videos');
   var lb = document.getElementById('lb'), lbM = document.getElementById('lbM'), lbC = document.getElementById('lbC'), li = 0, lastFocus;
